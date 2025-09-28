@@ -1,0 +1,93 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# ========================
+# Virtualenv / Poetry / Conda
+# ========================
+.venv/
+venv/
+ENV/
+env/
+*.conda
+*.lock
+
+# ========================
+# IDE (PyCharm, VSCode)
+# ========================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+
+# ========================
+# Checkpoints / Jupyter
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# TensorFlow / Keras
+# ========================
+*.h5
+*.pb
+*.tflite
+*.keras
+checkpoints/
+saved_model/
+tensorboard_logs/
+
+# ========================
+# Data / Cache
+# ========================
+__pycache__/
+.cache/
+.mypy_cache/
+.pytest_cache/
+*.sqlite3
+*.db
+
+# ========================
+# Streamlit / Dash
+# ========================
+.streamlit/
+
+# ========================
+# Images (результаты обучения, предсказания и т.п.)
+# ========================
+*.png
+*.jpg
+*.jpeg
+
+# ========================
+# Project-specific
+# ========================
+# Если ты хочешь хранить .h5 модели и графики в GitHub — УДАЛИ эти строки
+models/
